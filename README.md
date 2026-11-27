@@ -48,7 +48,6 @@ I am passionate about translating complex requirements into accessible, performa
 <!-- AUTO:ACTIVITY:START -->
 - Nov 10, 2026: pushed 1 commit to [imrand8/project_web_cashier](https://github.com/imrand8/project_web_cashier).
 - Nov 8, 2026: pushed 1 commit to [imrand8/project_web_cashier](https://github.com/imrand8/project_web_cashier).
-- Oct 26, 2026: pushed 1 commit to [imrand8/portfolio-imran](https://github.com/imrand8/portfolio-imran).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
