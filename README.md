@@ -16,32 +16,33 @@
 
 ## About Me
 
-An Information Technology (Diploma 3) graduate from Universitas Brawijaya, specializing in end-to-end web application development (Frontend & Backend) and UI/UX design. Skilled in designing responsive interfaces, building RESTful APIs, and managing database architecture.
+An Information Technology (Diploma 3) graduate from Universitas Brawijaya, specializing in end-to-end web application development (Frontend & Backend) and UI/UX design. Skilled in building responsive interfaces, designing RESTful APIs, and managing relational database architectures.
 
-Experienced as a Frontend & Backend Developer Intern at PT cmlabs Indonesia Digital, with a track record of integrating user-oriented design with scalable system architecture and Git-based version control.
+Experienced as a Frontend & Backend Developer Intern at PT cmlabs Indonesia Digital, with a strong track record of translating user-oriented designs into scalable, maintainable web systems using Git-based workflows.
 
 ## Current Focus
 
 | Area | What I am exploring |
 | --- | --- |
-| **Frontend** | Building responsive, accessible web interfaces using Laravel, Tailwind CSS, and JavaScript while optimizing UX flows. |
-| **Full-Stack** | Developing end-to-end web applications, architecture RESTful APIs, and managing MySQL & Supabase databases. |
-| **UI/UX & QA** | Designing intuitive user journeys in Figma, evaluating system navigation, and ensuring software quality. |
+| **Frontend** | Building responsive, interactive web interfaces using React, Next.js, Tailwind CSS, and modern JavaScript while optimizing UX flows. |
+| **Full-Stack** | Developing end-to-end web applications, architecting RESTful APIs with Node.js and Laravel, and managing MySQL, PostgreSQL, and Supabase databases. |
+| **UI/UX & QA** | Designing intuitive user journeys in Figma, evaluating system usability, and ensuring end-to-end software quality. |
 
 ## Featured Work
 
 | Project | Focus | Why it matters |
 | --- | --- | --- |
-| [**Travel System**](https://github.com/imrand8/project_buana_berlian) | Full-Stack Web | A web-based reservation and cargo management platform. [Live](https://travelbuanaberlian.com/) |
+| [**Simbara Coffee POS**](https://github.com/imrand8/project_web_cashier) | Full-Stack Web | A point-of-sale and cashier management web application built with React and Node.js. |
+| [**Travel System**](https://github.com/imrand8/project_buana_berlian) | Full-Stack Web | A web-based ticket reservation and cargo management platform. [Live](https://travelbuanaberlian.com/) |
 | [**Web Portfolio**](https://github.com/imrand8/portfolio-imran) | Frontend & Backend | A dynamic personal portfolio integrated with a backend database. [Live](https://imrndrjti.vercel.app/) |
 
-## Research Direction
+## Career Direction
 
-I am passionate about translating complex requirements into accessible, performant, and well-structured web applications. My professional direction centers on building robust backend services, seamless RESTful API communication, and user-centered web interfaces through modern software engineering practices.
+I am focused on turning complex business requirements into accessible, performant, and well-structured web applications. My goal as a Web & Full-Stack Developer is to build reliable backend services, seamless API integrations, and clean, user-centered interfaces through modern software engineering practices.
 
 ## Tech Stack
 
-`PHP` · `Laravel` · `Tailwind CSS` · `MySQL` · `Supabase` · `Figma`
+`JavaScript` · `React` · `Next.js` · `Node.js` · `PHP` · `Laravel` · `Tailwind CSS` · `MySQL` · `PostgreSQL` · `Supabase` · `Figma`
 
 ## Recent Activity
 
